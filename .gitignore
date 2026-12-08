@@ -1,0 +1,16 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Slicer output & temporary files
+*.gcode
+*.bgcode
+*.gx
+*.pwmo
+*.ctb
+*.goo
+*.sl1
+*.sl1s
+*.tmp
+*.bak
