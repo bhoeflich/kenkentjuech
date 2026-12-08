@@ -6,9 +6,21 @@ Zweifarbige 3D-Druck-Modelle von **Kenkentjüch** – dem traditionellen nordfri
 
 ## Über das Projekt
 
-Der [Jöölboom](https://de.wikipedia.org/wiki/J%C3%B6%C3%B6lboom) ist der traditionelle Weihnachtsbaum der Nordfriesischen Inseln und Halligen. Geschmückt wird er mit [Kenkentjüch](https://de.wikipedia.org/wiki/Kenkentj%C3%BCch) – charakteristischen Figuren wie Tieren, Schiff, Mühle sowie Adam und Eva, die traditionell als Gebildgebäck oder aus Salzteig gefertigt werden.
+### Was sind Jöölboom und Kenkentjüch?
 
-Die echten Kekse kann man meist nur in Bäckereien auf den Nordfriesischen Inseln kaufen. Für Menschen, die nicht dort leben, ist es daher oft schwer, an Kenkentjüch zu kommen. Genau aus diesem Grund haben wir dieses Open-Source-Projekt gestartet: Damit sich jede und jeder die Figuren einfach selbst mit dem 3D-Drucker herstellen kann.
+Da echte Tannenbäume auf den fast baumlosen Nordfriesischen Inseln und Halligen früher Mangelware waren und der Transport vom Festland teuer oder im Winter kaum möglich war, schufen sich die Inselbewohner einen eigenen, wiederverwendbaren Weihnachtsbaum: den **Jöölboom** (auf Sylt) bzw. **Kenkenbuum** / **Kenkenboom** (auf Föhr und Amrum).
+
+Er besteht aus einem kleinen Holzgestell, in das ein Kranz aus immergrünen Zweigen – meist **Buchsbaum** oder **Efeu** – eingeflochten wird. Häufig trägt das Gestell zudem vier Kerzen, die in Anlehnung an den Adventskranz an den Adventssonntagen entzündet werden. Nachdem der Brauch im 20. Jahrhundert zeitweise etwas in den Hintergrund geriet, erlebt er heute eine Renaissance: In vielen nordfriesischen Stuben stehen zur Weihnachtszeit inzwischen sowohl ein Tannenbaum als auch ein Jöölboom.
+
+Geschmückt wird der Baum mit dem **Kenkentjüch** (wörtlich etwa „Kinderzeug“, bezogen auf das Christkind; regional auch *Popen* genannt) – charakteristischen Figuren, die traditionell als Gebildgebäck, aus Salzteig oder aus Holz gefertigt werden. Jede Figur trägt eine eigene Bedeutung:
+
+- **Adam und Eva** stehen zentral am Fuß des Baumes unter dem Baum der Erkenntnis samt Schlange und symbolisieren den Ursprung der Menschheit.
+- **Tiere** wie Kuh, Schaf, Pferd, Hahn und Fisch (traditionell oft auch Schwein und Hund) stehen für die Lebensgrundlage, die Landwirtschaft sowie symbolische Eigenschaften – etwa das Pferd für Kraft und Ausdauer oder der Hahn für Wachsamkeit.
+- **Segelschiff und Mühle** verweisen auf die historische Bedeutung von Seefahrt und Ackerbau auf den Inseln und in Nordfriesland.
+
+### Warum dieses Open-Source-Projekt?
+
+Die echten Kenkentjüch-Kekse kann man meist nur in Bäckereien auf den Nordfriesischen Inseln kaufen. Für Menschen, die nicht dort leben, ist es daher oft schwer, an traditionelles Kenkentjüch zu kommen. Genau aus diesem Grund haben wir dieses Open-Source-Projekt gestartet: Damit sich jede und jeder die Figuren einfach selbst mit dem 3D-Drucker herstellen kann – langlebig, wiederverwendbar und frei zugänglich.
 
 ### Entstehung der Modelle
 
@@ -52,9 +64,15 @@ Die echten Kekse kann man meist nur in Bäckereien auf den Nordfriesischen Insel
 
 > **Tipp zum Skalieren:** Ein Verkleinern bis ca. **70 %** ist unkritisch – dabei **nur X und Y skalieren, nicht Z**, damit die Schichtdicken der roten Einlage erhalten bleiben.
 
+## Weiterführende Infos & Quellen
+
+- [Jöölboom – Tradition und Brauchtum (Landesportal Schleswig-Holstein)](https://www.schleswig-holstein.de/DE/landesportal/land-und-leute/typisch-sh/tradition-und-brauchtum/_documents/joeoelboom)
+- [Kenkentjüch – Wikipedia](https://de.wikipedia.org/wiki/Kenkentj%C3%BCch)
+- [Jöölboom – Wikipedia](https://de.wikipedia.org/wiki/J%C3%B6%C3%B6lboom)
+
 ## Mitmachen
 
-Verbesserungen, weitere traditionelle Figuren oder Fotos eurer gedruckten Jöölbooms sind herzlich willkommen – öffnet gerne ein Issue oder einen Pull Request!
+Verbesserungen, weitere traditionelle Figuren (z. B. Schwein oder Hund), Übersetzungen ins Nordfriesische (siehe [Issue #1](https://github.com/bhoeflich/kenkentjuech/issues/1)) oder Fotos eurer gedruckten Jöölbooms sind herzlich willkommen – öffnet gerne ein Issue oder einen Pull Request!
 
 ## Urheber & Dank
 
